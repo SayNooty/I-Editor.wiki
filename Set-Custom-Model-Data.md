@@ -1,5 +1,12 @@
 # Floats
 ## Values
+## Mode
 # Flags
+## Values
+## Mode
 # Strings
+## Values
+## Mode
 # Colors
+## Values
+## Mode
