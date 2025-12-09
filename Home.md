@@ -1,1 +1,1 @@
-Welcome to the I-Editor wiki!
+Information about using the I-Editor for beginners or non-experienced players
