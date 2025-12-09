@@ -1,9 +1,9 @@
-Enter either the Item ID or File Patch to change the display of the item model.
+Enter either the Item ID or File patch to change the display of the item model.
 
 # Item ID
 The item ID that exists in the game
 > Example: minecraft:<item_id>
-# File path
+# File Path
 Enter the path to the file of the model that is working correctly
 > Example: <.example>:<folder_name>/<item_id>
 
