@@ -5,6 +5,54 @@
 ## Max Creative Reach
 ## Hitbox Margin
 ## Mob Factor
+
+![Attack Range](https://cdn.modrinth.com/data/cached_images/86d701437ca8d8d3abd62a6050dd2a4791c3404a.png)
+
+<table>
+<tr>
+<th>Attack Range</th>
+<th>Default</th>
+<th>Minimum</th>
+<th>Maximum</th>
+</tr>
+<tr>
+<th>Min Reach</th>
+<th>0</th>
+<th>0</th>
+<th>64</th>
+</tr>
+<tr>
+<th>Max Reach</th>
+<th>3</th>
+<th>0</th>
+<th>64</th>
+</tr>
+<tr>
+<th>Min Creative Reach</th>
+<th>0</th>
+<th>0</th>
+<th>64</th>
+</tr>
+<tr>
+<th>Max Creative Reach</th>
+<th>5</th>
+<th>0</th>
+<th>64</th>
+</tr>
+<tr>
+<th>Hitbox Margin</th>
+<th>0.3</th>
+<th>0</th>
+<th>1</th>
+</tr>
+<tr>
+<th>Mob Factor</th>
+<th>1</th>
+<th>0</th>
+<th>2</th>
+</tr>
+</table>
+
 # Blocks Attacks
 ## Block Delay Seconds
 <code>Min: 0</code>
@@ -19,28 +67,28 @@
 ### Base
 ### Factor
 
-![Blocks Attacks](https://cdn.modrinth.com/data/cached_images/c098d9e1fd4568f9c7d27bd57cef11dbd129365c.png)
+![Blocks Attacks](https://cdn.modrinth.com/data/cached_images/b8cd61829eac2a43f715bea5b4404037c4056d20.png)
 
 # Break Sound
 ## Sound ID
 
-![Break Sound](https://cdn.modrinth.com/data/cached_images/7752f4e8d7b62d5097aa5dffadbe8c3e83e5bd14_0.webp)
+![Break Sound](https://cdn.modrinth.com/data/cached_images/a89453e4015bad9ed2d5831ec183c7fe9e2af03b_0.webp)
 
 # Can Break
 ## Block ID
 
-![Can Break](https://cdn.modrinth.com/data/cached_images/441cfe6e4408fe92e79fe10ce08917412d9c2823_0.webp)
+![Can Break](https://cdn.modrinth.com/data/cached_images/398fb1711fed53133ceca3476c1e7d5699ba52d5_0.webp)
 
 # Can Place On
 ## Block ID
 
-![Can Place On](https://cdn.modrinth.com/data/cached_images/9781f4e6eaa6fb596354d9b7b5fcd21431d365ac_0.webp)
+![Can Place On](https://cdn.modrinth.com/data/cached_images/ccd7e3691114cfb426f41a6db7574bebf7680fe5_0.webp)
 
 # Charged Projectiles
 ## Item ID
 ## Count
 
-![Charged Projectiles](https://cdn.modrinth.com/data/cached_images/021865de43739991eb460fe7e112cdede0b6f1dd_0.webp)
+![Charged Projectiles](https://cdn.modrinth.com/data/cached_images/713e137aef28db0af1890b9e54625651d46da1bb_0.webp)
 
 # Consumable
 ## Consume Seconds
@@ -48,12 +96,24 @@
 ## Sound ID
 ## Has Consume Particles
 
-![Consumable](https://cdn.modrinth.com/data/cached_images/f1f806ccf5c28576b4a1b2a57ffbee5b777b07b0.png)
+![Consumable](https://cdn.modrinth.com/data/cached_images/5e45a5aeefcb397a5ca9cd203daccff2a87ea65a.png)
 
 # Container
+
+![Container](https://cdn.modrinth.com/data/cached_images/4c89cb31028a605834bfc41cb8dd575691986dad_0.webp)
+
 # Container Loot
+
+![Container Loot](https://cdn.modrinth.com/data/cached_images/b4bdb42ebfeecdde412f2e6278fdd9750e21b705_0.webp)
+
 # Damage Resistant
+
+![Damage Resistant](https://cdn.modrinth.com/data/cached_images/424a2c95d4a1a1966b48eee0853a02e9e598f122_0.webp)
+
 # Damage Type
+
+![Damage Type](https://cdn.modrinth.com/data/cached_images/067c0237ab479fc925b1bc1b615096df1e3cc5d2_0.webp)
+
 # Death Protection
 # Debug Stick State
 # Dyed Color
