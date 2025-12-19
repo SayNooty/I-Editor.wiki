@@ -1,3 +1,10 @@
+# Attack Range
+## Min Reach
+## Max Reach
+## Min Creative Reach
+## Max Creative Reach
+## Hitbox Margin
+## Mob Factor
 # Blocks Attacks
 ## Block Delay Seconds
 <code>Min: 0</code>
