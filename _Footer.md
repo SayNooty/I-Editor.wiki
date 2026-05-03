@@ -5,6 +5,12 @@ Here you can select a specific element that you will edit on the item held in th
 - Name
 - Lore
 - Model
+- Display Tooltips
+- Banner Pattern
+- Trim
+- Book Cover
+- Firework
+- Potion
 - Custom Data
 - Custom Model Data
 - Attribute
@@ -12,8 +18,3 @@ Here you can select a specific element that you will edit on the item held in th
 - Enchantment
 - Damage
 - Count
-- Banner Pattern
-- Trim
-- Firework
-- Book Cover
-- Potion
