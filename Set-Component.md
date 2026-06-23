@@ -116,6 +116,7 @@
 
 # Death Protection
 # Debug Stick State
+# Dye
 # Dyed Color
 # Enchantable
 # Enchantment Glint Override
@@ -143,6 +144,7 @@
 # Rarity
 # Repair Cost
 # Repairable
+# Sulfur Cube Content
 # Suspicious Stew Effects
 # Swing Animation
 # Tool
