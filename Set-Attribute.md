@@ -16,12 +16,14 @@
 - **add_multiplied_base**
 - **add_multiplied_total**
 
+# Air Drag Modifier
 # Armor
 **Amount:** <code>Default: 0</code> | <code>Min: 0</code> | <code>Max: 30</code>
 # Armor Toughness
 # Attack Damage
 # Attack Knockback
 # Attack Speed
+# Below Name Distance
 # Block Break Speed
 # Block Interaction Range
 # Burning Time
@@ -31,6 +33,7 @@
 # Fall Damage Multiplier
 # Flying Speed
 # Mob Follow Range
+# Friction Modifier
 # Gravity
 # Jump Strength
 # Knockback Resistance
@@ -39,6 +42,7 @@
 # Max Health
 # Mining Efficiency
 # Movement Efficiency
+# Name Tag Distance
 # Speed
 # Oxygen Bonus
 # Safe Fall Distance
