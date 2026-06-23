@@ -17,12 +17,17 @@
 - **add_multiplied_total**
 
 # Air Drag Modifier
+**Amount:** <code>Default: 1</code> | <code>Min: 0</code> | <code>Max: 2048</code>
 # Armor
 **Amount:** <code>Default: 0</code> | <code>Min: 0</code> | <code>Max: 30</code>
 # Armor Toughness
+**Amount:** <code>Default: 0</code> | <code>Min: 0</code> | <code>Max: 20</code>
 # Attack Damage
+**Amount:** <code>Default: 2</code> | <code>Min: 0</code> | <code>Max: 2048</code>
 # Attack Knockback
+**Amount:** <code>Default: 0</code> | <code>Min: 0</code> | <code>Max: 5</code>
 # Attack Speed
+**Amount:** <code>Default: 4</code> | <code>Min: 0</code> | <code>Max: 1024</code>
 # Below Name Distance
 # Block Break Speed
 # Block Interaction Range
